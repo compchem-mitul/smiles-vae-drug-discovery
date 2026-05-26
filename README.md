@@ -70,4 +70,4 @@ MIT — feel free to fork, learn from, and build on this.
 
 ## Acknowledgements
 
-Built as a personal learning exercise with [Claude](https://claude.ai) as a tutor. The architecture follows Gómez-Bombarelli et al. (2018), *Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules*.
+Built as a personal learning exercise. The architecture follows Gómez-Bombarelli et al. (2018), *Automatic Chemical Design Using a Data-Driven Continuous Representation of Molecules*.
